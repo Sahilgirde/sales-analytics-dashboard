@@ -1,6 +1,6 @@
 # 📊 Sales Analytics Dashboard (Final Year B.Tech Project)
 
-[![CI/CD Pipeline](https://github.com/yourusername/sales-analytics-dashboard/actions/workflows/main.yml/badge.svg)](https://github.com/yourusername/sales-analytics-dashboard/actions/workflows/main.yml)
+[![CI/CD Pipeline](https://github.com/Sahilgirde/sales-analytics-dashboard/actions/workflows/main.yml/badge.svg)](https://github.com/Sahilgirde/sales-analytics-dashboard/actions/workflows/main.yml)
 
 > A full-stack web application for interactive sales data analysis, visualization, and predictive machine learning.
 > Built with **React + TailwindCSS** on the frontend and **FastAPI + Pandas + Scikit-Learn + SQLite** on the backend.
